@@ -53,3 +53,13 @@ The list covers the published outputs identified in these sources, not an indepe
 The journal list uses compact, black APA-style citations with DOI links. Conference abstracts were removed at the author’s request.
 
 The research overview was removed at the author’s request and can be restored from Git history. The publication order is Journal articles, Book contributions, then Other Works.
+
+## Interactive syllabus networks
+
+`docs/networks/` is linked directly from the 2024 curriculum journal citation. It presents the four archived Yonsei-Network datasets from the author's public Projects-and-Practices repository, using a shared canvas renderer and vendored D3 3.5.17 (license included). Only the four relevant datasets are copied. No raw syllabus text is bundled.
+
+Original source: https://github.com/geonsik-yu/Projects-and-Practices/tree/master/3.%20D3.js%20materials/Yonsei-Network
+
+The original similarity thresholds, department colors, required-course marks, and force-distance rule (20 / similarity) are retained. Original debug alerts and insecure HTTP dependency are not carried over. The full dataset's Python-style course-label wrappers are removed for display only. Prerequisite edges are shown as undirected relationships because the direction convention in the archived example is inconsistent; no prerequisite ordering is inferred. The shared renderer consolidates duplicate undirected pairs. All four datasets remain available as JSON.
+
+Verify data and links with `python3 checks/check_networks.py`. For browser verification, serve `docs/` over HTTP; opening the HTML directly as a file cannot load its JSON datasets.
