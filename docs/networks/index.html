@@ -4,8 +4,8 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Yonsei Syllabus Networks · Geonsik Yu</title>
 <meta name="description" content="Explore four interactive Yonsei University course networks based on syllabus similarity and prerequisite relationships.">
-<link rel="stylesheet" href="../styles.css?v=2"><link rel="stylesheet" href="networks.css">
-<script defer src="vendor/d3.v3.min.js"></script><script defer src="networks.js"></script>
+<link rel="stylesheet" href="../styles.css?v=2"><link rel="stylesheet" href="networks.css?v=2">
+<script defer src="vendor/d3.v3.min.js"></script><script defer src="networks.js?v=2"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -13,7 +13,7 @@
 <main id="main" class="wrap network-page">
 <p class="eyebrow">Interactive Example Page</p><h1>Yonsei syllabus networks</h1>
 <p>Explore how courses connect through the language of their syllabi. These four examples use the archived datasets from my original Yonsei network visualizations.</p>
-<p><a href="https://doi.org/10.1633/JISTaP.2024.12.1.5">Read the curriculum visualization article</a> · <a href="https://github.com/geonsik-yu/Projects-and-Practices/tree/master/3.%20D3.js%20materials/Yonsei-Network">Original examples and data</a></p>
+<p><a href="https://doi.org/10.1633/JISTaP.2024.12.1.5">Read the curriculum visualization article</a></p>
 <div class="controls"><label for="network">Choose a network</label><select id="network">
 <option value="1">1 · Mathematics, economics, business &amp; industrial engineering</option>
 <option value="2">2 · Korean literature, library science &amp; computer science</option>
@@ -22,12 +22,13 @@
 </select></div>
 <h2 id="network-title">Mathematics, economics, business &amp; industrial engineering</h2>
 <p id="description">Courses connected by syllabus similarity, with links below 0.15 omitted.</p>
-<div class="toolbar"><form id="course-form"><label for="course">Find a course</label><input id="course" list="courses" placeholder="e.g. BIZ1101" autocomplete="off"><datalist id="courses"></datalist><button type="submit">Find</button></form><button id="fit" type="button">Fit network</button><button id="zoom-in" type="button" aria-label="Zoom in">Zoom in</button><button id="zoom-out" type="button" aria-label="Zoom out">Zoom out</button><button id="pause" type="button">Pause layout</button></div>
+<div class="toolbar"><form id="course-form"><label for="course">Find a course</label><input id="course" list="courses" placeholder="e.g. BIZ1101" autocomplete="off"><datalist id="courses"></datalist><button type="submit">Find</button></form><form id="major-form"><label for="major">Find set by major code</label><input id="major" list="majors" placeholder="e.g. BIZ" autocomplete="off"><datalist id="majors"></datalist><button type="submit">Find set</button></form><button id="fit" type="button">Fit network</button><button id="zoom-in" type="button" aria-label="Zoom in">Zoom in</button><button id="zoom-out" type="button" aria-label="Zoom out">Zoom out</button><button id="pause" type="button">Pause layout</button></div>
+<p id="lookup-result" role="status" hidden></p>
 <p id="status" role="status">Loading network…</p>
-<div class="graph-shell"><canvas id="graph" tabindex="0" aria-label="Interactive course network. Use the course lookup and controls to explore connections.">Use the course lookup below to read course connections.</canvas></div>
-<p class="instructions">Scroll or pinch to zoom; drag the background to pan. Click a course to highlight its connections. Use the course lookup for keyboard access. With the graph focused, use arrow keys to pan and + or − to zoom.</p>
+<div class="graph-shell"><canvas id="graph" tabindex="0" aria-label="Interactive course network. Use the course lookup and controls to explore connections.">Use the course and major-code lookup controls to explore the network.</canvas></div>
+<p class="instructions">Scroll or pinch to zoom; drag the background to pan. Click a course to highlight its connections. Find a major code to highlight its courses; Fit network clears the selection. Use the lookup controls for keyboard access. With the graph focused, use arrow keys to pan and + or − to zoom.</p>
 <p id="legend" class="legend"></p>
-<section aria-labelledby="details-title"><h3 id="details-title">Course connections</h3><p id="selection" role="status">Select a course to see its connected courses.</p><ul id="connections"></ul></section>
-<noscript><p>JavaScript is needed for the interactive graphs. The original datasets are available from the source link above.</p></noscript>
+
+<noscript><p>JavaScript is needed for the interactive graphs. </p></noscript>
 </main><footer class="wrap"><span>Geonsik Yu · Archived research examples</span><a href="../#publications">Back to portfolio</a></footer>
 </body></html>

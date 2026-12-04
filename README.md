@@ -60,6 +60,8 @@ The research overview was removed at the author’s request and can be restored 
 
 Original source: https://github.com/geonsik-yu/Projects-and-Practices/tree/master/3.%20D3.js%20materials/Yonsei-Network
 
-The original similarity thresholds, department colors, required-course marks, and force-distance rule (20 / similarity) are retained. Original debug alerts and insecure HTTP dependency are not carried over. The full dataset's Python-style course-label wrappers are removed for display only. Prerequisite edges are shown as undirected relationships because the direction convention in the archived example is inconsistent; no prerequisite ordering is inferred. The shared renderer consolidates duplicate undirected pairs. All four datasets remain available as JSON.
+The original similarity thresholds, required-course marks, and force-distance rule (20 / similarity) are retained. Original debug alerts and insecure HTTP dependency are not carried over. The full dataset's Python-style course-label wrappers are removed for display only. Prerequisite edges are shown as undirected relationships because the direction convention in the archived example is inconsistent; no prerequisite ordering is inferred. The shared renderer consolidates duplicate undirected pairs. All four datasets remain available as JSON.
 
 Verify data and links with `python3 checks/check_networks.py`. For browser verification, serve `docs/` over HTTP; opening the HTML directly as a file cannot load its JSON datasets.
+
+Major-code lookup highlights and fits courses sharing the three-character prefix (for example BIZ). Colors use a higher-contrast palette; colors may repeat across majors in the full network, so code lookup identifies exact sets. The source link and separate course-connections list were removed from the page at the author’s request.
