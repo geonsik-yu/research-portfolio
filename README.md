@@ -28,7 +28,7 @@ Official setup reference: https://docs.github.com/en/pages/getting-started-with-
 
 - Confirm affiliation and institutional email; add an approved portrait and public CV if desired.
 - The healthcare book chapter has conflicting titles in local sources and is marked in press. Its final title and publication status remain to be confirmed with the author before adding it.
-- The patent is described in Other Research Interests; its exact title, identifier, and status still need verification.
+- Other Works lists the course-search patent in citation format. The patent record identifies inventors 박선주, 유건식, 김탁희; grant publication KR101923312B1 dated November 28, 2018; and application KR1020170059116A. Source: https://patents.google.com/patent/KR20180124493A/en. English author initials follow the local CV. No claim about current ownership is made.
 
 ## Content provenance
 
@@ -51,3 +51,5 @@ Bibliographic checks and links:
 The list covers the published outputs identified in these sources, not an independently exhaustive scholarly index. The in-press chapter is the remaining bibliographic question.
 
 The journal list uses compact, black APA-style citations with DOI links. Conference abstracts were removed at the author’s request.
+
+The research overview was removed at the author’s request and can be restored from Git history. Other Works appears immediately after the journal articles, followed by Book contributions.
