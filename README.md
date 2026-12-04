@@ -67,3 +67,5 @@ Verify data and links with `python3 checks/check_networks.py`. For browser verif
 Major-code lookup highlights and fits courses sharing the three-character prefix (for example BIZ). Colors use a higher-contrast palette; colors may repeat across majors in the full network, so code lookup identifies exact sets. The source link and separate course-connections list were removed from the page at the author’s request.
 
 The patent context is based on the local CV (curriculum analysis and recommendation) and Korean grant publication KR101923312B1: claims 1–13 and description paragraphs 0002–0019, 0030–0055, and 0065. Filing, registration, and publication dates follow the grant cover. No transfer-agreement terms or personal addresses are included.
+
+Patent transfer context: signed assignment agreement dated October 31, 2023, cover and Articles 2–4 and 9. The webpage describes the agreement, not independently verified completion of registration, payment, or deployment. Financial amounts and private agreement documents are not published.
