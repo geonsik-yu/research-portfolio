@@ -24,16 +24,28 @@ Only `docs/` is the website. Do not add clinical datasets, private working docum
 
 Official setup reference: https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
 
-## Content review before launch
+## Content review
 
-- Confirm affiliation, institutional email, and manuscript statuses.
-- Confirm whether to show submitted and in-preparation work publicly.
-- Add an approved portrait and public CV if desired.
-- Expand the bibliography after reconciling inconsistent titles and author lists in the source materials.
-- Remove the draft footer and manuscript-status review note once checked.
+- Confirm affiliation and institutional email; add an approved portrait and public CV if desired.
+- The healthcare book chapter has conflicting titles in local sources and is marked in press. Its final title and publication status remain to be confirmed with the author before adding it.
+- The patent is described in Other Research Interests; its exact title, identifier, and status still need verification.
 
-## Draft provenance
+## Content provenance
 
-Drafted on December 4, 2026 from the local `output/cv/CV_BioMed_DS_UF_Epidemiology.docx` and `2026-12-01_Profile.md` in the parent workspace. The CV was read directly. Career, education, teaching, service, project summaries, and email follow that CV. The three selected published article titles, venues, and DOI links follow the December profile's publisher-verified notes. No new publisher verification was performed during this setup.
+Career, education, teaching, service, and research summaries follow the local `output/cv/CV_BioMed_DS_UF_Epidemiology.docx` and `2026-12-01_Profile.md` in the parent workspace. No private source files are included in this repository.
 
-The CV and its construction script contain conflicting bibliographic versions for several older papers, the bluetongue paper, book chapters, and a patent. Full author lists, disputed citations, patent identifiers, and citation counts are intentionally omitted pending verification. Earlier research is described at the topic level. This is a selective draft, not a complete publication inventory.
+On December 4, 2026, the work-in-progress section was removed at the author's request. The publication section now displays all seven published journal articles identified in the CV, a 2023 conference abstract, and the 2017 Korean book contribution. Entries are always visible; there is no selected-publications limit, pagination, or collapsed list. Submitted and in-preparation manuscripts are excluded.
+
+Bibliographic checks and links:
+
+- 2026 diabetes article: https://doi.org/10.3390/diabetology7060116 (December research profile and local corrected citation).
+- 2026 behavior article: https://scholar.afit.edu/facpub/3063/ (institutional record).
+- 2026 bluetongue article: https://doi.org/10.1016/j.ecolmodel.2026.111646 (publisher title/venue and corrected local author list).
+- 2024 opinion article: https://doi.org/10.1186/s12889-024-18310-6 (publisher and PubMed metadata).
+- 2024 curriculum article: https://yonsei.elsevierpure.com/en/publications/visualization-of-university-curriculum-for-multidisciplinary-lear/ (Yonsei institutional record).
+- 2022 EEE article: https://doi.org/10.1371/journal.pone.0272130 (PLOS title, authors, and co-first-author note).
+- 2016 logistics article: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002143675 (KCI metadata); Yonsei's research institute also lists pages 1–14. This corrects the CV's erroneous curriculum-design title.
+- 2023 conference abstract: https://www.informs-sim.org/wsc23papers/by_auth.html and https://www.informs-sim.org/wsc23papers/doc113.pdf. Title spelling follows the conference index.
+- 2017 book: https://series.naver.com/ebook/detail.series?OSType=pc&productNo=3824916 and the National Assembly Library catalog identify Yu as a contributor. The page lists the book contribution rather than asserting an unverified chapter title or author order.
+
+The list covers the published outputs identified in these sources, not an independently exhaustive scholarly index. The in-press chapter is the remaining bibliographic question.
