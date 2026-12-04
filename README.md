@@ -34,7 +34,7 @@ Official setup reference: https://docs.github.com/en/pages/getting-started-with-
 
 Career, education, teaching, service, and research summaries follow the local `output/cv/CV_BioMed_DS_UF_Epidemiology.docx` and `2026-12-01_Profile.md` in the parent workspace. No private source files are included in this repository.
 
-On December 4, 2026, the work-in-progress section was removed at the author's request. The publication section now displays all seven published journal articles identified in the CV, a 2023 conference abstract, and the 2017 Korean book contribution. Entries are always visible; there is no selected-publications limit, pagination, or collapsed list. Submitted and in-preparation manuscripts are excluded.
+On December 4, 2026, the work-in-progress section was removed at the author's request. The publication section now displays all seven published journal articles identified in the CV, and the 2017 Korean book contribution. Entries are always visible; there is no selected-publications limit, pagination, or collapsed list. Submitted and in-preparation manuscripts are excluded.
 
 Bibliographic checks and links:
 
@@ -49,3 +49,5 @@ Bibliographic checks and links:
 - 2017 book: https://series.naver.com/ebook/detail.series?OSType=pc&productNo=3824916 and the National Assembly Library catalog identify Yu as a contributor. The page lists the book contribution rather than asserting an unverified chapter title or author order.
 
 The list covers the published outputs identified in these sources, not an independently exhaustive scholarly index. The in-press chapter is the remaining bibliographic question.
+
+The journal list uses compact, black APA-style citations with DOI links. Conference abstracts were removed at the author’s request.
