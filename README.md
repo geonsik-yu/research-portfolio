@@ -52,4 +52,4 @@ The list covers the published outputs identified in these sources, not an indepe
 
 The journal list uses compact, black APA-style citations with DOI links. Conference abstracts were removed at the author’s request.
 
-The research overview was removed at the author’s request and can be restored from Git history. Other Works appears immediately after the journal articles, followed by Book contributions.
+The research overview was removed at the author’s request and can be restored from Git history. The publication order is Journal articles, Book contributions, then Other Works.
