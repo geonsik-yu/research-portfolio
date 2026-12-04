@@ -65,3 +65,5 @@ The original similarity thresholds, required-course marks, and force-distance ru
 Verify data and links with `python3 checks/check_networks.py`. For browser verification, serve `docs/` over HTTP; opening the HTML directly as a file cannot load its JSON datasets.
 
 Major-code lookup highlights and fits courses sharing the three-character prefix (for example BIZ). Colors use a higher-contrast palette; colors may repeat across majors in the full network, so code lookup identifies exact sets. The source link and separate course-connections list were removed from the page at the author’s request.
+
+The patent context is based on the local CV (curriculum analysis and recommendation) and Korean grant publication KR101923312B1: claims 1–13 and description paragraphs 0002–0019, 0030–0055, and 0065. Filing, registration, and publication dates follow the grant cover. No transfer-agreement terms or personal addresses are included.
