@@ -69,3 +69,5 @@ Major-code lookup highlights and fits courses sharing the three-character prefix
 The patent context is based on the local CV (curriculum analysis and recommendation) and Korean grant publication KR101923312B1: claims 1–13 and description paragraphs 0002–0019, 0030–0055, and 0065. Filing, registration, and publication dates follow the grant cover. No transfer-agreement terms or personal addresses are included.
 
 Patent transfer context: signed assignment agreement dated October 31, 2023, cover and Articles 2–4 and 9. The webpage describes the agreement, not independently verified completion of registration, payment, or deployment. Financial amounts and private agreement documents are not published.
+
+The Presentations & Posters section transcribes seven talks and six posters from the local CV_BioMed_DS_UF_Epidemiology.docx. Presentation titles and author lists follow that CV; they have not been independently reconciled against conference programs. No abstract attachments are included.
