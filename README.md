@@ -71,3 +71,5 @@ The patent context is based on the local CV (curriculum analysis and recommendat
 Patent transfer context: signed assignment agreement dated October 31, 2023, cover and Articles 2–4 and 9. The webpage describes the agreement, not independently verified completion of registration, payment, or deployment. Financial amounts and private agreement documents are not published.
 
 The Presentations & Posters section uses the original CV_PubHealth-5.pdf for seven talks and six posters, including dates, venues, and presenter credit. Poster titles and authors were reconciled with the poster PDFs linked from that CV and matching local copies. The Winter Simulation Conference 2023 author order follows the poster (Yu, Garee, Ventresca, Yih), which differs from the CV. Links point to the six original poster files; no conference abstracts or private CV files are bundled.
+
+The November 2026 INFORMS invited talk was added from CV_IE_DS-22.pdf; its title and November 1–4 San Francisco meeting were cross-checked against the INFORMS acceptance letter for abstract 3271. The section now contains eight talks and six posters.
