@@ -9,3 +9,5 @@
 .publications .section-heading{max-width:none}
 
 .timeline-keywords{font-size:.875rem;margin:.5rem 0}.timeline details{margin-top:.5rem}.timeline summary{cursor:pointer;font-size:.9rem;font-weight:600;color:var(--ink);width:fit-content}.timeline summary:focus-visible{outline:3px solid #df8500;outline-offset:3px}.timeline details ul{padding-left:1.2rem;margin:.6rem 0 0}.timeline details li{margin-bottom:.5rem}
+
+.timeline .affiliation-detail{font-weight:400;color:var(--muted)}
